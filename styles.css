@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0 16px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+button {
+  background: #0b6b57;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
